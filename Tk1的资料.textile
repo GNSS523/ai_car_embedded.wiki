@@ -1,2 +1,3 @@
 Welcome to the ai_car_embedded wiki!
-
+1、简单介绍jetson tk1：Jetson TK1使用了NVIDIA最新发布的Tegra K1处理器，其架构与位于美国橡树岭国家实验室的超级计算机“Titan”相同，完全能够运行任何Titan可以运行的东西——当然速度更慢而已，与Arduino和树莓派相似，但远比后两者强大，可以进行每秒326千兆的浮点运算。
+2、http://elinux.org/Jetson_TK1#About_Tegra_K1 
