@@ -10,15 +10,18 @@ Introduction
 
 
 ***
-# 1. Objective （目标）
-    任务的具体是做什么：
-    级别是什么 （初级，中级，高级）
+## 1. Objective （目标）
+
+### 目的：安装NK1
+_Jetson TK1是NVIDIA基于Tegra K1开发的一块低成本开发板，板载一块Tegra K1 32-bit（Logan）芯片，开发板上还有一个HDMI输出，一个以太网口，一个USB 3.0，一个micro USB口，SATA，mini PCIe，SD卡插槽，调试口有串口DB9和JTAG，以及众多的IO接口引出。可以说是麻雀虽小，五脏俱全。_
 
 
-    ![NK1](http://img.blog.csdn.net/20140529202332578)
+## 知识点：
 
 
 # 2. Procedure （步骤）
+
+1. 
 
 
 # 3. Knowledge (知识点)
