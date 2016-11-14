@@ -43,14 +43,13 @@ Introduction
 * CUDA无法安装
 描述： 
 
-xxxxxxxxxxx
+`xxxxxxxxxxx`
 
-解决方案：xxxxxxxxxxxxx
+解决方案：
 
+`xxxxxxxxxxxxx`
 
-参考：   
-
-[CUDA: nvcc without CUDA toolkit](http://stackoverflow.com/questions/19973177/cuda-nvcc-without-cuda-toolkit)
+参考：   [CUDA: nvcc without CUDA toolkit](http://stackoverflow.com/questions/19973177/cuda-nvcc-without-cuda-toolkit)
 
 * 安装Tegra报错
 
