@@ -35,11 +35,11 @@ Jetson TK1是NVIDIA基于Tegra K1开发的一块低成本开发板，板载一�
 
 # 3. 问题 (知识点)
 
-1. CUDA无法安装
+* CUDA无法安装
 
 解决方案：xxxxxxxxxxxxx
 
-2. 安装Tegra报错
+* 安装Tegra报错
 
 解决方案：xxxxxxxxxxxxx
 
