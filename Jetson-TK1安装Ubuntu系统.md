@@ -33,7 +33,7 @@ Introduction
 
 `sudo tar --numeric-owner -jxpf Tegra124_Linux_R19.2.0_armhf.tbz2`
 
-**安装CUDA **
+**安装CUDA**
 
 `cd Linux_for_Tegra/rootfs`
 `sudo tar --numeric-owner -jxpf ../../Tegra_Linux_Sample-Root-Filesystem_R19.2.0_armhf.tbz2`
@@ -41,8 +41,16 @@ Introduction
 ## 3. 问题 (知识点)
 
 * CUDA无法安装
+描述： 
+
+xxxxxxxxxxx
 
 解决方案：xxxxxxxxxxxxx
+
+
+参考：   
+
+[CUDA: nvcc without CUDA toolkit](http://stackoverflow.com/questions/19973177/cuda-nvcc-without-cuda-toolkit)
 
 * 安装Tegra报错
 
