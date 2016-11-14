@@ -16,8 +16,10 @@ Introduction
 
 
 # 3. Reference 参考
-[NVIDIA官方提供的安装指南](http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_QuickStartGuide.pdf#nameddest=)
+* [NVIDIA官方提供的安装指南](http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_QuickStartGuide.pdf#nameddest=)
 
-[博客1](http://blog.csdn.net/pyen/article/details/27563819)
-[博客2](http://www.cnblogs.com/frombeijingwithlove/p/4421690.html)
-[博客3](http://m.blog.csdn.net/article/details?id=49805573)
+* [博客1](http://blog.csdn.net/pyen/article/details/27563819)
+
+* [博客2](http://www.cnblogs.com/frombeijingwithlove/p/4421690.html)
+
+* [博客3](http://m.blog.csdn.net/article/details?id=49805573)
