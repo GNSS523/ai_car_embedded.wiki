@@ -10,7 +10,7 @@ Introduction
 
 
 ***
-## 1. Objective （目标）
+## Objective （目标）
 
 **目的：**安装NK1
 安装Linux ubuntu在 Jetson TK1上面
@@ -25,7 +25,7 @@ Introduction
 
 > xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
 
-## 2. Procedure （步骤）
+## Procedure （步骤）
 
 **1.下载并烧写L4T系统**
 
@@ -38,7 +38,7 @@ Introduction
 `cd Linux_for_Tegra/rootfs`
 `sudo tar --numeric-owner -jxpf ../../Tegra_Linux_Sample-Root-Filesystem_R19.2.0_armhf.tbz2`
 
-## 3. 问题 (知识点)
+##问题 (知识点)
 
 **CUDA无法安装**
 
@@ -51,7 +51,7 @@ Introduction
 参考：   [CUDA: nvcc without CUDA toolkit](http://stackoverflow.com/questions/19973177/cuda-nvcc-without-cuda-toolkit)
 
 
-## 4. Reference 参考
+## Reference 参考
 [NVIDIA官方提供的安装指南](http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_QuickStartGuide.pdf#nameddest=)
 [博客1](http://blog.csdn.net/pyen/article/details/27563819)
 [博客2](http://www.cnblogs.com/frombeijingwithlove/p/4421690.html)
