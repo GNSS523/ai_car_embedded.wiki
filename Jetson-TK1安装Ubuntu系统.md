@@ -41,6 +41,7 @@ Introduction
 ## 3. 问题 (知识点)
 
 * CUDA无法安装
+
 描述： 
 
 `xxxxxxxxxxx`
@@ -51,9 +52,6 @@ Introduction
 
 参考：   [CUDA: nvcc without CUDA toolkit](http://stackoverflow.com/questions/19973177/cuda-nvcc-without-cuda-toolkit)
 
-* 安装Tegra报错
-
-解决方案：xxxxxxxxxxxxx
 
 ## 4. Reference 参考
 [NVIDIA官方提供的安装指南](http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_QuickStartGuide.pdf#nameddest=)
