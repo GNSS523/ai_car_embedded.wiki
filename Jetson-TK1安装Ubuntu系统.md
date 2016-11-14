@@ -27,28 +27,26 @@ Introduction
 
 ## 2. Procedure （步骤）
 
-**下载并烧写L4T系统**
+**1.下载并烧写L4T系统**
 
 目前发布的最新版本是19.2，本步骤所有操作在Linux机器上完成。
 
 `sudo tar --numeric-owner -jxpf Tegra124_Linux_R19.2.0_armhf.tbz2`
 
-**安装CUDA**
+**2.安装CUDA**
 
 `cd Linux_for_Tegra/rootfs`
 `sudo tar --numeric-owner -jxpf ../../Tegra_Linux_Sample-Root-Filesystem_R19.2.0_armhf.tbz2`
 
 ## 3. 问题 (知识点)
 
-* CUDA无法安装
+**CUDA无法安装**
 
-描述： 
-
-`xxxxxxxxxxx`
+`问题描述  xxxxxxxxxxx`
 
 解决方案：
 
-`xxxxxxxxxxxxx`
+`解决方案的描述  xxxxxxxxxxxxx`
 
 参考：   [CUDA: nvcc without CUDA toolkit](http://stackoverflow.com/questions/19973177/cuda-nvcc-without-cuda-toolkit)
 
