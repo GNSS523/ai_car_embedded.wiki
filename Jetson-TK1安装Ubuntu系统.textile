@@ -1,0 +1,3 @@
+1、该链接是NVIDIA官方提供的安装指南：http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_QuickStartGuide.pdf#nameddest=Introduction
+*****************************************************************************************************************
+2、我的具体安装过程（待续...）
