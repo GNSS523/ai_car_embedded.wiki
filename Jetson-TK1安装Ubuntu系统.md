@@ -13,7 +13,9 @@ Introduction
 # 1. Objective （目标）
     任务的具体是做什么：
     级别是什么 （初级，中级，高级）
-    ![](http://img.blog.csdn.net/20140529202332578)
+
+
+    ![NK1](http://img.blog.csdn.net/20140529202332578)
 
 
 # 2. Procedure （步骤）
