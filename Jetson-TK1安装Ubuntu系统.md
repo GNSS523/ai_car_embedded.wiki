@@ -38,7 +38,7 @@ Introduction
 `cd Linux_for_Tegra/rootfs`
 `sudo tar --numeric-owner -jxpf ../../Tegra_Linux_Sample-Root-Filesystem_R19.2.0_armhf.tbz2`
 
-##问题 (知识点)
+##问题 
 
 **CUDA无法安装**
 
@@ -56,3 +56,7 @@ Introduction
 [博客1](http://blog.csdn.net/pyen/article/details/27563819)
 [博客2](http://www.cnblogs.com/frombeijingwithlove/p/4421690.html)
 [博客3](http://m.blog.csdn.net/article/details?id=49805573)
+
+
+_完成人：xxx_
+_更新时间：xxx_
