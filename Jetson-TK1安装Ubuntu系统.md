@@ -3,7 +3,6 @@
 Introduction
 
 1）、系统安装可以参考以下博客：http://blog.csdn.net/pyen/article/details/27563819 和http://www.cnblogs.com/frombeijingwithlove/p/4421690.html 以及 http://m.blog.csdn.net/article/details?id=49805573
-2、我的具体安装过程（待续...）
 
 
 
@@ -29,9 +28,14 @@ Introduction
 
 **1.下载并烧写L4T系统**
 
-目前发布的最新版本是19.2，本步骤所有操作在Linux机器上完成。
+目前发布的最新版本是21.3.0
 
-`sudo tar --numeric-owner -jxpf Tegra124_Linux_R19.2.0_armhf.tbz2`
+**所需工具：**jetson tk1 开发板一块， 电源线， USB数据线， 一台装有ubuntu系统的电脑。
+
+1）从官网装下载[驱动包Tegra124_Linux_R19.2.0_armhf.tbz2](http://developer.download.nvidia.com/embedded/L4T/r21_Release_v3.0/Tegra124_Linux_R21.3.0_armhf.tbz2)以及[根文件系统包Tegra_Linux_Sample-Root-Filesystem_R19.2.0_armhf.tbz2](http://developer.download.nvidia.com/embedded/L4T/r21_Release_v3.0/Tegra_Linux_Sample-Root-Filesystem_R21.3.0_armhf.tbz2)，将上面下载的两个文件包放到一个文件夹中，并且拷贝到准备好的电脑中。
+
+2）首先解压Tegra124_Linux_R19.2.0_armhf.tbz2，使用指令：`sudo tar --numeric-owner -jxpf Tegra124_Linux_R19.2.0_armhf.tbz2`
+
 
 **2.安装CUDA**
 
