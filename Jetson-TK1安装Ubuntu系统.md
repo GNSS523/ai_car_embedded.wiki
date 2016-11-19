@@ -34,7 +34,7 @@ Introduction
 
 1）从官网装下载[驱动包Tegra124_Linux_R19.2.0_armhf.tbz2](http://developer.download.nvidia.com/embedded/L4T/r21_Release_v3.0/Tegra124_Linux_R21.3.0_armhf.tbz2)以及[根文件系统包Tegra_Linux_Sample-Root-Filesystem_R19.2.0_armhf.tbz2](http://developer.download.nvidia.com/embedded/L4T/r21_Release_v3.0/Tegra_Linux_Sample-Root-Filesystem_R21.3.0_armhf.tbz2)，将上面下载的两个文件包放到一个文件夹中，并且拷贝到准备好的电脑中。
 
-2）首先解压Tegra124_Linux_R19.2.0_armhf.tbz2，要在终端进入存放该包的文件夹，使用指令：`sudo tar --numeric-owner -jxpf Tegra124_Linux_R21.3.0_armhf.tbz2`
+2）首先解压Tegra124_Linux_R21.3.0_armhf.tbz2，要在终端进入存放该包的文件夹，使用指令：`sudo tar --numeric-owner -jxpf Tegra124_Linux_R21.3.0_armhf.tbz2`
 
 3)解压完成后会出现名字为linux_for_tegrae的文件夹，`cd linux_for_tegrae`进入该文件夹，`ls`查看到rootfs文件夹，进入该文件夹，然后把Tegra_Linux_Sample-Root-Filesystem_R21.3.0_armhf.tbz2这个包解压缩在这里面，方法是这个文件夹里运行代码：
 `sudo tar --numeric-owner -jxpf ../../Tegra_Linux_Sample-Root-Filesystem_R21.3.0_armhf.tbz2`然后输入`cd ..`返回上一级文件夹。
