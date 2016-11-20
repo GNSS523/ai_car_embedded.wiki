@@ -36,15 +36,15 @@ Introduction
 
 2）首先解压Tegra124_Linux_R21.3.0_armhf.tbz2，要在终端进入存放该包的文件夹，使用指令：`sudo tar --numeric-owner -jxpf Tegra124_Linux_R21.3.0_armhf.tbz2`
 
-3)解压完成后会出现名字为linux_for_tegrae的文件夹，`cd linux_for_tegrae`进入该文件夹，`ls`查看到rootfs文件夹，进入该文件夹，然后把Tegra_Linux_Sample-Root-Filesystem_R21.3.0_armhf.tbz2这个包解压缩在这里面，方法是这个文件夹里运行代码：
+3)解压完成后会出现名字为linux_for_tegrae的文件夹，`cd linux_for_tegrae`进入该文件夹，`ls`查看到rootfs文件夹，`cd rootfs`进入该文件夹，然后把Tegra_Linux_Sample-Root-Filesystem_R21.3.0_armhf.tbz2这个包解压缩在rootfs文件夹中，方法是运行代码：
 `sudo tar --numeric-owner -jxpf ../../Tegra_Linux_Sample-Root-Filesystem_R21.3.0_armhf.tbz2`然后输入`cd ..`返回上一级文件夹。
 
 4)在这个文件夹里执行下列代码，会执行安装脚本，生成真正的system image。`sudo ./apply_binaries.sh`
 
-5)开始刷机，在tk1开发板上有三个物理按钮，可以看到force recoverry按钮，板子上面标有该字样，紧邻的是reset键，最里边的是softpower键，然后按住最右边的force recoverry键别松手，再按一下reset键，板子就重启进入了recovery mode，然后在ubuntu主机上输入：
+5)开始刷机，在tk1开发板上有三个物理按钮，可以看到force recoverry按钮，板子上面标有该字样，紧邻的是reset键，最里边的是softpower键，然后按住force recoverry键别松手，再按一下reset键，指示灯会闪一下，板子就进入了recovery mode，然后在ubuntu主机上输入：
 `sudo ./flash.sh -S 8GiB jetson-tk1 mmcblk0p1`，然后会弹出一个设备，这个就是tk1了，接着就是等待，直到出现successfully，系统安装成功。
 
-6)注意：在我安装系统的过程中没有出现问题，如果你安装出现问题，可以参考上述提供的三个博客，但是可能是安装的源文件有问题，这里就导致后面安装cuda是，在终端下载数据包会一直丢包，所以现在推荐使用官方APP**Jetpack**来安装系统，这个方法右面会介绍。
+6)注意：在我安装系统的过程中没有出现问题，如果你安装出现问题，可以参考上述提供的三个博客。但是可能是安装的源文件有问题，这里就导致后面安装cuda时，在终端下载数据包会一直丢包，所以现在推荐使用官方APP**Jetpack**来安装系统，这个方法后面会介绍。
 
 
 
@@ -53,14 +53,16 @@ Introduction
 
 **工具：**一块jetson tk1开发板，一根HDMI转VGA线缆一根。
 
+进行安装cuda之前，要确定已经安装好了Ubuntu系统，不论你使用的是那种方法安装。
+
 1)下载[cuda-repo-l4t-r21.2-6-5-prod_6.5-34_armhf.deb](http://developer.download.nvidia.com/compute/cuda/6_5/rel/installers/cuda-repo-l4t-r21.2-6-5-prod_6.5-34_armhf.deb)
 
-2)cd 进入存放cuda数据包的文件夹，并解压，在终端使用一下指令：
+2)cd 进入存放cuda数据包的文件夹，并解压，在终端使用指令：
 `sudo dpkg -i cuda-repo-l4t-r21.2-6-5-prod_6.5-34_armhf.deb`
 
 3)执行更新：`sudo apt-get install update`
 
-4)安装cuda-toolkit-6-5：`sudo apt-get install cuda-toolkit-6-5`这一步会下载超过1G的数据，所以要保证开发板的存储足够。
+4)安装cuda-toolkit-6-5：`sudo apt-get install cuda-toolkit-6-5`这会下载超过1G的数据，所以要保证开发板的存储足够。
 
 5)配置环境变量:在终端中执行命令: `gredit ~/.bashrc`打开文件，在文件尾部添加如下
 `# Add CUDA bin & library paths:`
