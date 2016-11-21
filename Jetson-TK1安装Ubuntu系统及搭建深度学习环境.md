@@ -44,7 +44,7 @@ Introduction
 5)开始刷机，在tk1开发板上有三个物理按钮，可以看到force recoverry按钮，板子上面标有该字样，紧邻的是reset键，最里边的是softpower键，然后按住force recoverry键别松手，再按一下reset键，指示灯会闪一下，板子就进入了recovery mode，然后在ubuntu主机上输入：
 `sudo ./flash.sh -S 8GiB jetson-tk1 mmcblk0p1`，然后会弹出一个设备，这个就是tk1了，接着就是等待，直到出现successfully，系统安装成功。
 
-6)注意：在我安装系统的过程中没有出现问题，如果你安装出现问题，可以参考上述提供的三个博客。但是可能是安装的源文件有问题，这里就导致后面安装cuda时，在终端下载数据包会一直丢包，所以现在推荐使用官方APP**Jetpack**来安装系统，这个方法后面会介绍。
+6)注意：在我安装系统的过程中没有出现问题。
 
 
 
@@ -64,7 +64,7 @@ Introduction
 
 4)安装cuda-toolkit-6-5：`sudo apt-get install cuda-toolkit-6-5`这会下载超过1G的数据，所以要保证开发板的存储足够。
 
-5)配置环境变量:在终端中执行命令: `gredit ~/.bashrc`打开文件，在文件尾部添加如下
+5)配置环境变量:在终端中执行命令: `gedit ~/.bashrc`打开文件，在文件尾部添加如下
 `# Add CUDA bin & library paths:`
 `export PATH=/usr/local/cuda/bin:$PATH`
 `exportLD_LIBRARY_PATH=/usr/local/cuda/lib:$LD_LIBRARY_PATH`保存文件退出。
@@ -73,6 +73,20 @@ Introduction
 
 7)验证CUDA是否安装成功：`nvcc -V`(注意：V是大写)
 
+**3.安装cuDNN v2**
+
+1)下载[cuDNN v2 Library for L4T (ARM) 21.1](https://developer.nvidia.com/rdp/assets/cudnn-65-l4t-v2-asset)。
+
+2)把下载好的cuDNN v2 Library for L4T (ARM) 21.1放到jetson tk1中，cd 进入存放文件的文件夹。
+
+3)在终端输入`tar zxvf cudnn-6.5-linux-ARM-v2.tgz`解压cuDNN v2 Library for L4T (ARM) 21.1。
+
+4)ls看到cudnn-6.5-linux-ARM-v2 然后输入`cd cudnn-6.5-linux-ARM-v2`进入该文件夹。
+
+5)输入`cp cudnn.h /usr/local/cuda-6.5/include/`把cudnn.h拷贝到include中。
+
+6)输入指令`cp libcudnn* /usr/local/cuda-6.5/lib/`把libcudnn*拷贝到lib中。
+
 
 
 
@@ -80,18 +94,25 @@ Introduction
 
 **CUDA无法安装**
 
-`问题描述:在我安装上述的步骤1给jetson tk1 安装Ubuntu系统后，按照步骤2继续安装cuda，当执行sudo apt-get install update后终端会提示大量的数据包下载失败，以至于最后安装失败`
+`问题描述:在我安装上述的步骤1给jetson tk1 安装Ubuntu系统后，按照步骤2继续安装cuda，当执行sudo apt-get install update后终端会提示大量的来自Ubuntu官网的数据包下载失败，以至于最后安装失败`
 
 解决方案：
 
-`解决方案的描述：利用jetpack安装系统，再安装步骤2安装cuda，就不存在上述问题，可能是步骤1下载的源文件出现问题了。`
+`解决方案的描述：经过多次的重复验证，出现问题的原因主要来自两个方面:第一，安装的系统有问题，建议重新安装，因为在安装系统解压文件是很有可能出现问题。第二，当执行sudo apt-get update 指令时，由于网络原因产生无法与Ubuntu服务器连接，这是可以重复多次使用该指令，或者等到网络状况好的情况再安装。在安装opencv时也会遇到这个情况。`
 
 
 ## Reference 参考
-[NVIDIA官方提供的安装指南](http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_QuickStartGuide.pdf#nameddest=)
-[博客1](http://blog.csdn.net/pyen/article/details/27563819)
-[博客2](http://www.cnblogs.com/frombeijingwithlove/p/4421690.html)
-[博客3](http://m.blog.csdn.net/article/details?id=49805573)
+* [NVIDIA官方提供的安装指南](http://developer.download.nvidia.com/embedded/jetson/TK1/docs/2_GetStart/Jeston_TK1_QuickStartGuide.pdf#nameddest=)
+
+* [Ubuntu安装参考1](http://blog.csdn.net/pyen/article/details/27563819)
+
+* [Ubuntu安装参考2](http://www.cnblogs.com/frombeijingwithlove/p/4421690.html)
+
+* [Ubuntu安装参考3](http://m.blog.csdn.net/article/details?id=49805573)
+
+* [cuda和opencv安装参考](http://blog.csdn.net/hysteric314/article/details/49819409)
+
+* [cuda,opencv,cudnn,tensorflow参考](https://github.com/Lisandro79/JetsonCaffe/wiki/Install-Tensorflow-on-TK1)
 
 
 _完成人：xxx_
