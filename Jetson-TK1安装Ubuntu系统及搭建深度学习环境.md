@@ -87,18 +87,102 @@ Introduction
 
 6)输入指令`cp libcudnn* /usr/local/cuda-6.5/lib/`把libcudnn*拷贝到lib中。
 
+**4.安装opencv**
 
+注:因为opencv需要一来cuda的一些库,所以在确定要安装opencv之前系统要安装好CUDA Toolkit.
 
+1)安装opencv之前要首先安装[OpenCV4Tegra](),安装opencv所依赖的一些库,在终端中输入指令:`sudo apt-add-repository universe` 
+
+`sudo apt-get update`,安装OpenCV4Tegra,输入:`sudo dpkg -i libopencv4tegra-repo_2.4.13_armhf_l4t-r21.deb`(根据版本不
+
+同适当修改) `sudo apt-get update` `sudo apt-get install libopencv4tegra libopencv4tegra-dev` ,如果系统的版本Under
+
+L4T 19.x.
+
+2)接下我们安装一些支持库:
+
+`sudo apt-get -y install build-essential make cmake cmake-curses-gui g++`
+
+`sudo apt-get -y install libavformat-dev libavutil-dev libswscale-dev`
+
+`sudo apt-get -y install libv4l-dev`
+
+`sudo apt-get -y install libeigen3-dev`
+
+`sudo apt-get -y install libglew1.6-dev`
+
+`sudo apt-get -y install libgtk2.0-dev`
+
+3)下载[opencv-2.4.9.zip](),cd 进去存放opencv-2.4.9.zip的文件夹,解压压缩包`sudo unzip opencv-2.4.9.zip`,移动解压包
+
+`mv opencv-2.4.9 ~`.
+
+4)Configure OpenCV using CMake:
+
+`cd ~/opencv-2.4.9`
+
+`mkdir build`
+
+`cd build`
+
+`cmake -DWITH_CUDA=ON -DCUDA_ARCH_BIN="3.2" -DCUDA_ARCH_PTX="" -DBUILD_TESTS=OFF -DBUILD_PERF_TESTS=OFF ..`
+
+5)编译opencv:`sudo make -j4 install`
+
+6)cd 进入/usr/local/lib:
+
+`echo "# Use OpenCV and other custom-built libraries." >> ~/.bashrc`
+
+`echo "export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib/" >> ~/.bashrc`
+
+`source ~/.bashrc`
+
+**5.安装caffe**
+
+1)安装相关的支持库:
+
+`sudo apt-get install git`
+
+`sudo apt-get install libprotobuf-dev libleveldb-dev libsnappy-dev libopencv-dev libhdf5-serial-dev protobuf-compiler`
+
+`sudo apt-get install --no-install-recommends libboost-all-dev`
+
+`sudo apt-get install libatlas-base-dev`
+
+`sudo apt-get install python-dev`
+
+`sudo apt-get install libgflags-dev libgoogle-glog-dev liblmdb-dev`
+
+2)下载caffe源码
+
+`git clone http://github.com/bvlc/caffe.git`
+
+`cd caffe`
+
+`mv Makefile.config.example Makefile.config`
+
+3)编译caffe
+
+`make -j 8 all`等待编译成功(在编译的时候会出现错误,解决见下面).
 
 ##问题 
 
-**CUDA无法安装**
+**1. CUDA无法安装**
 
 `问题描述:在我安装上述的步骤1给jetson tk1 安装Ubuntu系统后，按照步骤2继续安装cuda，当执行sudo apt-get install update后终端会提示大量的来自Ubuntu官网的数据包下载失败，以至于最后安装失败`
 
 解决方案：
 
 `解决方案的描述：经过多次的重复验证，出现问题的原因主要来自两个方面:第一，安装的系统有问题，建议重新安装，因为在安装系统解压文件是很有可能出现问题。第二，当执行sudo apt-get update 指令时，由于网络原因产生无法与Ubuntu服务器连接，这是可以重复多次使用该指令，或者等到网络状况好的情况再安装。在安装opencv时也会遇到这个情况。`
+
+**2. 安装caffe遇到的问题**
+
+`在输入make -j 8 all 后会进入编译状态,但是当编译到85%的时候会报错,这里不记得完整的报错提示了,大致是安装的g++的版本与当前caffe库不能匹配,并且编译caffe的进程会中断,我尝试了很多次编译,并且每次都是进程达到85%时报错,之后认为可能时在更新相关库的时候因为丢包问题而产生的,所以更新多次相关包还是报错.`
+
+解决方案:
+
+`看到了caffe的作者的一片关于jetson平台安装caffe的文章(后面找到这篇文章会贴上来),说当前版本caffe不支持4.8版本g++,应该把自己系统的4.8版的更换成g++-4.7,在tk1的系统根目录下搜g++,找到g++-4.8,查看其属性找到它所在的文件夹,在终端cd 进入存放g++-4.8的文件夹,输入指令sudo apt-get install g++-4.7,安装4.7版,再重新编译就OK了.`
+
 
 
 ## Reference 参考
@@ -114,6 +198,9 @@ Introduction
 
 * [cuda,opencv,cudnn,tensorflow参考](https://github.com/Lisandro79/JetsonCaffe/wiki/Install-Tensorflow-on-TK1)
 
+* [安装opencv的参考教程](http://elinux.org/Jetson/Installing_OpenCV)
 
-_完成人：xxx_
-_更新时间：xxx_
+
+_完成人：司凤洋_
+
+_更新时间：2016年11月28日_
