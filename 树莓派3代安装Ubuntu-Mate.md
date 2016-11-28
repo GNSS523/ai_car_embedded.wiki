@@ -7,8 +7,8 @@
 ***
 
 ##一、下载Ubuntu Mate
-  1、在官网下载最新版的Ubuntu Mate，官网地址为：https://ubuntu-mate.org/raspberry-pi/ 
-  2、下载后得到文件：ubuntu-mate-16.10-desktop-armhf-raspberry-pi-3.img.xzer 
+    1、在官网下载最新版的Ubuntu Mate，官网地址为：https://ubuntu-mate.org/raspberry-pi/ 
+    2、下载后得到文件：ubuntu-mate-16.10-desktop-armhf-raspberry-pi-3.img.xzer 
 
 ***
 
