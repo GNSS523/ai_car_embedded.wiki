@@ -1,4 +1,5 @@
-1、系统安装
+##1、系统安装
+
 1.1、下载Ubuntu-mate镜像：https://ubuntu-mate.org/raspberry-pi/
      
      下载SDFormatterv4：https://www.sdcard.org/downloads/formatter_4/
@@ -8,7 +9,7 @@
 
 1.3、用Win32DiskImager将ubuntu-mate镜像（ubuntu-mate-16.04-desktop-armhf-raspberry-pi.img）写入TF中
 
-2、系统配置
+##2、系统配置
 
  2.1、修改文件系统大小
 
