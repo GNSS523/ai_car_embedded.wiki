@@ -4,6 +4,15 @@
 ##该链接主要内容：
 ###1. Python 2.7+ Installation
     1.1.在Raspbian下安装
+        如果你正在使用一个Raspbian发行版，安装Picamera最好的方法是使用系统包管理软件apt进行安装。这可以让picamera轻松升级到最新
+        版。并且卸载也很简单。如果你想让使用raspbian系统的所有用户都使用picamera，就简单的用apt进行安装吧。
+        $ sudo apt-get update
+        $ sudo apt-get install python-picamera
+        升级可以用以下方法：
+        $ sudo apt-get update
+        $ sudo apt-get upgrade
+        如果想卸载，请运行：
+        $ sudo apt-get remove python-picamera
     1.2.用户级别安转
     1.3.系统级别安装
     1.4.虚拟机环境安装
