@@ -1,6 +1,7 @@
 VNC 是一款优秀的远程控制软件，开源的。
 
 在树莓派上安装VNC，就可以远程控制了。
+
 一、首先，在树莓派上安装Tight VNC 包
 
 sudo apt-get install tightvncserver
