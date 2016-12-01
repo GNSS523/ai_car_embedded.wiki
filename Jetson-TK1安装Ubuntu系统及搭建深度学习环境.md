@@ -91,7 +91,7 @@ Introduction
 
 注:因为opencv需要一来cuda的一些库,所以在确定要安装opencv之前系统要安装好CUDA Toolkit.
 
-1)安装opencv之前要首先安装[OpenCV4Tegra](),安装opencv所依赖的一些库,在终端中输入指令:`sudo apt-add-repository universe` 
+1)安装opencv之前要首先安装[OpenCV4Tegra](http://pan.baidu.com/s/1eRQ28JS),`密码：berc`,安装opencv所依赖的一些库,在终端中输入指令:`sudo apt-add-repository universe` 
 
 `sudo apt-get update`,安装OpenCV4Tegra,输入:`sudo dpkg -i libopencv4tegra-repo_2.4.13_armhf_l4t-r21.deb`(根据版本不
 
@@ -113,7 +113,7 @@ L4T 19.x.
 
 `sudo apt-get -y install libgtk2.0-dev`
 
-3)下载[opencv-2.4.9.zip](),cd 进去存放opencv-2.4.9.zip的文件夹,解压压缩包`sudo unzip opencv-2.4.9.zip`,移动解压包
+3)下载[opencv-2.4.9.zip](http://pan.baidu.com/s/1eSqlhku),`密码：ufvs`,cd 进去存放opencv-2.4.9.zip的文件夹,解压压缩包`sudo unzip opencv-2.4.9.zip`,移动解压包
 
 `mv opencv-2.4.9 ~`.
 
