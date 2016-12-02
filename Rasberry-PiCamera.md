@@ -26,17 +26,86 @@
 
 ###4.基本用法
     4.1.捕获图像到一个文件
+使用capture方法可以轻松将捕捉到的图像输出至指定文件。 
+下面这个实例是捕捉一个分辨率为1024*768的图像，并将之输出到cui.jpg中：
+import tim
+
+import picamera
+
+with picamera.PiCamera() as camera:
+
+    camera.resolution = (1024, 768)
+
+    camera.start_preview() #摄像头预热2秒
+
+    time.sleep(2)
+
+    camera.capture('cui.jpg')
+
+
     4.2.捕获到流
-    4.3.捕获到一个Python图像库图像
+
+这个实例是通过capture()方法将捕捉的一个图像转成一个以jpeg解码的流（bytes流）:
+
+import io
+
+import time
+
+import picamera
+
+my_stream = io.BytesIO()# 创建一个流
+
+with picamera.PiCamera() as camera:
+
+    camera.start_preview() # 摄像头预热
+
+    time.sleep(2)
+
+    camera.capture(my_stream, 'jpeg')
+
+需要注意的是，这不像输出到一个文件，该流捕捉以后会自动关闭脚本，因为在这个实例中没有对流进行其他操作
+
+4.3.捕获图像转化PIL image图像
+首先我们要捕捉一个图像流，然后通过流读取将图像的数据转换成PIL image对象。
+
+import io
+
+import time
+
+import picamera
+
+from PIL import Image
+
+stream = io.BytesIO()# 创建一个流
+
+with picamera.PiCamera() as camera:
+
+    camera.start_preview()
+
+    time.sleep(2)
+
+    camera.capture(stream, format='jpeg')
+
+stream.seek(0)# 将指针指向流的开始
+
+image = Image.open(stream)
+
     4.4.捕获时序图像序列
     4.5.捕获到网络流
     4.6.录取视频到文件
+
     4.7.录取视频到一个流
+
     4.8.视频录取制为多个文件
+
     4.9.录取全分辨率视频
+
     4.10.录制到一个环形流
+
     4.11.录制到一个网络流
+
     4.12.控制摄像头的LED灯
+
 ###5.高级用法
     5.1.RGB格式原始图像捕获
     5.2.Rapid capture and processing
