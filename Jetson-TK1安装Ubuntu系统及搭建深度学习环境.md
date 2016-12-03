@@ -20,10 +20,6 @@ Introduction
 
 > Jetson TK1是NVIDIA基于Tegra K1开发的一块低成本开发板，板载一块Tegra K1 32-bit（Logan）芯片，开发板上还有一个HDMI输出，一个以太网口，一个USB 3.0，一个micro USB口，SATA，mini PCIe，SD卡插槽，调试口有串口DB9和JTAG，以及众多的IO接口引出。可以说是麻雀虽小，五脏俱全。
 
-**Tegra**
-
-> xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
-
 ## Procedure （步骤）
 
 **1.下载并烧写L4T系统**
@@ -97,7 +93,7 @@ Introduction
 
 同适当修改) `sudo apt-get update` `sudo apt-get install libopencv4tegra libopencv4tegra-dev` ,如果系统的版本Under
 
-L4T 19.x.
+L4T 19.x.安装opencv4Tegra只需要两条指令：`sudo dpkg -i libopencv4tegra_2.4.10.1_armhf.deb`，`sudo dpkg -i libopencv4tegra-dev_2.4.10.1_armhf.deb`
 
 2)接下我们安装一些支持库:
 
