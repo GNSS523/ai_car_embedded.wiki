@@ -4,11 +4,11 @@
 
 **问题描述：** 可以正常导入tensorflow，但是无法正常进行GPU运算。
 
-![问题描述图片1](https://github.com/GNSS523/ai_car_embedded/blob/master/picture1.jpg)，
+![问题描述图片1](https://github.com/GNSS523/ai_car_embedded/blob/master/picture1.jpg)
 
-![问题描述图片2](https://github.com/GNSS523/ai_car_embedded/blob/master/picture2.jpg)，
+![问题描述图片2](https://github.com/GNSS523/ai_car_embedded/blob/master/picture2.jpg)
 
-![问题描述图片3](https://github.com/GNSS523/ai_car_embedded/blob/master/picture3.png)。
+![问题描述图片3](https://github.com/GNSS523/ai_car_embedded/blob/master/picture3.png)
 
 ***
 
